@@ -1,0 +1,11 @@
+{
+  "name": "fashionstore",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Minimal npm package manifest for the FashionStore workspace.",
+  "scripts": {
+    "dev": "mvn -f FashonStore/pom.xml jetty:run",
+    "build": "mvn -f FashonStore/pom.xml package",
+    "test": "echo No tests configured yet."
+  }
+}
